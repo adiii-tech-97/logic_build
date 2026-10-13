@@ -1,0 +1,22 @@
+# data = [
+#     [
+#         "Rahul",
+#         [10, 20, 30, 40, 50],
+#         [
+#             "Pune",
+#             ["Python", "Django", "SQL", "React"],
+#             [True, False, True],
+#             (101, "Amit")
+#         ]
+#     ]
+# ]
+
+
+# data[0][2][1].insert(2, "Java")
+# print(data)
+
+
+
+
+
+
