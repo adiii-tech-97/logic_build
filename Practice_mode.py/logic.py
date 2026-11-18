@@ -26,7 +26,7 @@
 
 
 
-
+'''
 stock_data = [
     {
         "Date": "01-01-2026",
@@ -428,3 +428,47 @@ def performance_report():
 
 
 performance_report()
+'''
+
+#==================================================#
+
+import numpy as np
+#1)
+arr = np.array([12, 25, 38, 45, 50, 67, 80, 91])
+print(arr > 40)                   # All numbers greater than 40
+print(arr[ arr % 2==0])           # Find all even numbers
+print(arr[(arr>=25) & (arr<=70)]) # Find all numbers between 25 and 70 (inclusive).
+
+
+#2)
+data = np.array([1,2,3,4,5,6,7,8,9,10,11,12])
+print(data.reshape(3,4))  # Reshape it into a 3 × 4 array.
+print(data.reshape(4,3))  # Reshape it into a 4 × 3 array.
+print(data.flatten())     # Convert it into a 1D array using flatten().
+
+#3)
+marks = np.array([45, 67, 89, 32, 76, 90, 55, 81])
+print(marks.mean())      # Mean (average)
+print(marks.max())       # Maximum value
+print(marks.min())       # Minimum value
+print(marks.std())       # standard deviation 
+print(np.median(marks))  # Median
+
+#4)
+arr = np.array([45, 12, 89, 34, 67, 23, 90])
+print(np.sort(arr))        # sorted array in accending order
+print(np.sort(arr)[::-1])  # sorted array in desending order
+print(np.argmax(arr))      # find the maximum values index
+print(np.argmin(arr))      # find the minimum values index
+
+
+#5)
+arr = np.array([[10, 20, 30],
+                [40, 50, 60],
+                [70, 80, 90]])
+
+print(arr.sum(axis=1))     # Sum of each row
+print(arr.sum(axis=0))     # Sum of each column
+print(arr[1])              # Extract the second row
+print(arr[:,2])            # Extract the third column
+print(arr[arr > 50])       # Find values greater than 50
