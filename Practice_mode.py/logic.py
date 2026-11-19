@@ -1,32 +1,32 @@
-# import numpy as np
+import numpy as np
 
-# num = np.array([2,5,6,7,9,11])
-# for i in num:
-#     for j in num:
-#         if i+j==9:
-#             print(j)
-
-
-# for i in range(1, 101):
-#     num = i
-#     digit_sum = 0
-
-#     while num > 0:
-#         digit_sum += num % 10
-#         num = num // 10
-
-#     if digit_sum % 2 == 0:
-#         print(i)
-
-# count = 0
-# for i in range(1,501):
-#     if i%7 == 0 and i%5 != 0:
-#         count += 1
-# print(count)
+num = np.array([2,5,6,7,9,11])
+for i in num:
+    for j in num:
+        if i+j==9:
+            print(j)
 
 
+for i in range(1, 101):
+    num = i
+    digit_sum = 0
 
-'''
+    while num > 0:
+        digit_sum += num % 10
+        num = num // 10
+
+    if digit_sum % 2 == 0:
+        print(i)
+
+count = 0
+for i in range(1,501):
+    if i%7 == 0 and i%5 != 0:
+        count += 1
+print(count)
+
+
+
+
 stock_data = [
     {
         "Date": "01-01-2026",
@@ -428,7 +428,7 @@ def performance_report():
 
 
 performance_report()
-'''
+
 
 #==================================================#
 
@@ -472,3 +472,19 @@ print(arr.sum(axis=0))     # Sum of each column
 print(arr[1])              # Extract the second row
 print(arr[:,2])            # Extract the third column
 print(arr[arr > 50])       # Find values greater than 50
+
+
+#==================================================#
+
+import pandas as pd 
+
+data = {
+    "Name": ["Amit", "Rahul", "Sneha", "Priya", "Karan"],
+    "Age": [22, 25, 21, 24, 23],
+    "Salary": [25000, 35000, 28000, 40000, 30000],
+    "Department": ["IT", "HR", "IT", "Finance", "HR"]
+}
+df =pd.DataFrame(data)
+print(df)
+print(df.head())
+print(df.info())
