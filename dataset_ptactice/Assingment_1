@@ -1,0 +1,40 @@
+import pandas as pd 
+
+df = pd.read_csv(r"C:\Users\DELL\Downloads\customer_purchase_dataset_assignment_001.csv")
+
+print(df.head(5))
+print("="*20)
+
+print(df.tail(5))
+print("="*20)
+
+print(df.shape)
+print("="*20)
+
+print(df.columns)
+print("="*20)
+
+print(df.info)
+print("="*20)
+
+print(df.describe)
+print("="*20)
+
+print(df.isnull().sum())
+print("="*20)
+
+print(df.duplicated().sum())
+print("="*20)
+
+print(df[df.duplicated()])
+print("="*20)
+
+duplicates = df[df.duplicated(keep=False)]
+print(duplicates)
+print("="*20)
+
+print(df["Customer_ID"].duplicated().sum())
+print("="*20)
+
+print(df[df["Customer_ID"].duplicated(keep=False)].sort_values("Customer_ID"))
+print("="*20)
