@@ -38,3 +38,17 @@ print("="*20)
 
 print(df[df["Customer_ID"].duplicated(keep=False)].sort_values("Customer_ID"))
 print("="*20)
+
+print(df.dtypes)
+print("="*20)
+
+print(df.describe())
+print("="*20)
+
+print(df[df["Age"] < 0])
+
+print(df[df["Age"] > 100])
+
+print(df[df["Purchase_Amount"] < 0])
+
+print(df[df["Purchase_Amount"] > 100000])
