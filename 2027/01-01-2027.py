@@ -24,3 +24,9 @@ print(df.info())
 
 #4.Find the average salary
 print(df["Salary"].mean())
+
+#5.Find the maximum salary
+print(df["Salary"].max())
+
+#6.	Find the minimum salary
+print(df["Salary"].min())
