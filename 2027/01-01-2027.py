@@ -21,3 +21,6 @@ print(df.tail(3))
 
 #3.	Display dataset information
 print(df.info())
+
+#4.Find the average salary
+print(df["Salary"].mean())
