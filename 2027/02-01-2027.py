@@ -11,3 +11,6 @@ else:
     bill = (100 * 5) + (200 * 7) + (units - 200) * 100
 
 
+print("Customer Name:", Customer_Name)
+print("Units Consumed:", units)
+print("Total Electricity Bill: Rs.", bill)
