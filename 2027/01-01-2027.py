@@ -30,3 +30,22 @@ print(df["Salary"].max())
 
 #6.	Find the minimum salary
 print(df["Salary"].min())
+
+#7.Filter employees with salary greater than 40,000
+result = df[
+    (df["Salary"]>40000)
+]
+print(result)
+
+#8.	Display only IT department employees
+dep = df[
+    (df["Department"] == "IT")
+]
+print(dep)
+
+#9.Sort employees by salary in descending order
+
+print(df["Salary"].sort_values(ascending = False))
+
+#10.Find the average salary department-wise
+print(df.groupby("Department")["Salary"].mean())
